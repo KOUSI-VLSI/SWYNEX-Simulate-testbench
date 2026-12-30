@@ -1,0 +1,27 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Wed Dec 30 05:10:29 2026
+[*]
+[dumpfile] "C:\Users\DELL\Downloads\SWYNEX_task_03\evidence\simulation\controller.vcd"
+[savefile] "C:\Users\DELL\Downloads\SWYNEX_task_03\evidence\gtk_waveform_only.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-14.600000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 246
+[signals_width] 86
+[sst_expanded] 1
+[sst_vpaned_height] 157
+@28
+controller_tb.dut.enable
+controller_tb.dut.input_a
+controller_tb.dut.input_b
+controller_tb.dut.out
+controller_tb.dut.reset
+controller_tb.enable
+controller_tb.input_a
+controller_tb.input_b
+controller_tb.out
+controller_tb.reset
+[pattern_trace] 1
+[pattern_trace] 0

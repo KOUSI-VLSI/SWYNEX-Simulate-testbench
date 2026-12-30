@@ -1,0 +1,52 @@
+$date
+	Wed Dec 30 10:35:42 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module controller_tb $end
+$var wire 1 ! out $end
+$var reg 1 " enable $end
+$var reg 1 # input_a $end
+$var reg 1 $ input_b $end
+$var reg 1 % reset $end
+$scope module dut $end
+$var wire 1 " enable $end
+$var wire 1 # input_a $end
+$var wire 1 $ input_b $end
+$var wire 1 ! out $end
+$var wire 1 % reset $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0%
+1$
+1#
+1"
+1!
+$end
+#10000
+0!
+0"
+#20000
+1"
+1%
+#30000
+0#
+0%
+#40000
+0$
+1#
+#50000
+x!
+1$
+x#
+#60000

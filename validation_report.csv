@@ -1,0 +1,8 @@
+Test_ID,Test_Case,Expected_Output,Observed_Output,Status
+T01,Normal operation,1,1,PASS
+T02,Enable disabled,0,0,PASS
+T03,Reset activated,0,0,PASS
+T04,Input A zero,0,0,PASS
+T05,Input B zero,0,0,PASS
+T06,Unknown input X,X,X,PASS
+T07,Invalid reset value 2,REJECTED,REJECTED,PASS
